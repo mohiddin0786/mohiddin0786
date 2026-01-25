@@ -1,12 +1,20 @@
-## Hi there 👋
+### Hi 👋 I’m Mowla Mohiddin Mohammad
 
-I'm Mowla Mohiddin Mohammad
+🎓 CS Undergraduate | Data Analytics | Machine Learning Passion
 
-I'm a Computer Science undergraduate specializing in Data Analytics, 
-interested in Machine Learning, data-driven systems, and open-source development.
+🔍 Currently building:
+- ML fundamentals (from scratch implementations)
+- End-to-end ML workflows
+- Open source readiness
 
-🔹 Currently learning: ML fundamentals, model building from scratch  
-🔹 Interested in: Data science, ML tooling, open-source projects  
-🔹 Tech stack: Python, Pandas, NumPy, Scikit-learn, Java, Flask  
+📌 Strengths:
+Python, NumPy, Pandas, Scikit-learn, Flask, Data preprocessing
+
+🚀 Projects in progress:
+- ml-from-scratch (Linear, Logistic, KNN, etc.)
+
+🎯 Goals:
+- Contribute to Open Source (GSoC 2026 / 2027 prep)
+- Focus areas: ML tooling, data pipelines, algorithm internals
 
 📫 Reach me: www.linkedin.com/in/md-m-mohiddin | mmohiddinm007@gmail.com
